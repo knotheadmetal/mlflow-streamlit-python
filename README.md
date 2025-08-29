@@ -1,6 +1,6 @@
 # 📈 Dashboard de Cotações - Análise e Previsão de Criptomoedas
 
-## 🎯 Visão Geral
+## 🎯 Visão Geral 
 
 Este projeto Python completo e profissional oferece análise e previsão de cotações de moedas FIAT e criptomoedas utilizando uma stack moderna de tecnologias. O sistema coleta dados em tempo real, aplica modelos de Machine Learning para previsão e apresenta os resultados em uma interface interativa desenvolvida com Streamlit.
 
